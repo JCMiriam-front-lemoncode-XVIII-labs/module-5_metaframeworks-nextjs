@@ -1,0 +1,33 @@
+.page {
+  min-height: 70vh;
+  display: grid;
+  place-content: center;
+  padding: 40px;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.page h1 {
+  margin: 0;
+  font-size: 2.4rem;
+}
+
+.page p {
+  color: var(--muted);
+}
+
+.page a {
+  width: max-content;
+  margin: 16px auto;
+  padding: 12px 16px;
+  color: #fff;
+  background: var(--primary);
+  border-radius: 6px;
+}
